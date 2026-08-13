@@ -7,31 +7,6 @@ UI served straight from a Rust SSH server.
 ssh -p 2222 profile@your-domain.com
 ```
 
-```
-╭──────────────────────────────────────────────────────────────────────╮
-│                                                                      │
-│                               ◆ ◆ ◆                                  │
-│                                                                      │
-│                    M U B I N   M U H A M M A D                       │
-│                                                                      │
-│                        FRONTEND ENGINEER                             │
-│                                                                      │
-│              Building fast, accessible web experiences               │
-│                                                                      │
-│    React  •  TypeScript  •  Web Performance  •  SEO  •  Rust         │
-│                                                                      │
-│   ─ NAVIGATION ────────────────────────────────────────────────      │
-│                                                                      │
-│   ❯ [1] About         Who I am and what I care about                 │
-│     [2] Experience    Where I have worked                            │
-│     [3] Projects      Things I have built                            │
-│     [4] Skills        Technologies I work with                       │
-│     [5] Contact       How to reach me                                │
-│                                                                      │
-│         ↑↓  navigate    ⏎  select    1-5  jump    q  quit            │
-╰──────────────────────────────────────────────────────────────────────╯
-```
-
 ## Features
 
 - **SSH portfolio** — a real SSH server ([russh](https://github.com/Eugeny/russh))
