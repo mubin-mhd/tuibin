@@ -1,0 +1,159 @@
+# ─────────────────────────────────────────────────────────────
+# Portfolio content — everything the TUI renders lives here.
+# Edit freely; the application validates this file at startup.
+# ─────────────────────────────────────────────────────────────
+
+name = "Mukhammad Nur Mubin"
+title = "Frontend Engineer"
+tagline = "Building fast, accessible web experiences"
+location = "Indonesia"
+experience_years = 5
+
+[about]
+description = """
+Passionate about building beautiful, intuitive, and high-performance web applications by leveraging modern web technologies and integrating AI-powered tools into my workflow. With a strong focus on clean code, responsive design, and seamless user experiences, I thrive at the intersection of design, technology, and innovation.
+"""
+focus = [
+  "React",
+  "NodeJS",
+  "TypeScript",
+  "Web Performance",
+  "SEO",
+  "Rust",
+  "Developer Experience",
+]
+philosophy = "Simple beats clever. Fast beats flashy. Ship, measure, refine."
+
+[contact]
+email = "ariamubin79@gmail.com"
+github = "https://github.com/mubin-mhd"
+linkedin = "https://linkedin.com/in/mubin98"
+website = "https://mubin.netlify.app/"
+availability = [
+  "International opportunities",
+  "Remote positions",
+  "Interesting engineering projects",
+  "Tech education"
+]
+
+# ── Skills ────────────────────────────────────────────────────
+# level is 1..=10 and controls the bar width.
+
+[[skills]]
+category = "Frontend"
+items = [
+  { name = "React", level = 9 },
+  { name = "TypeScript", level = 8 },
+  { name = "JavaScript", level = 9 },
+  { name = "CSS / Tailwind", level = 9 },
+  { name = "Next.js", level = 8 },
+]
+
+[[skills]]
+category = "Backend"
+items = [
+  { name = "Node.js", level = 8 },
+  { name = "Rust", level = 5 },
+  { name = "MySQL", level = 6 },
+]
+
+[[skills]]
+category = "Infrastructure"
+items = [
+  { name = "Docker", level = 7 },
+  { name = "CI/CD", level = 7 },
+]
+
+# ── Experience ────────────────────────────────────────────────
+
+[[experience]]
+company = "OLX Indonesia"
+role = "Frontend Engineer (PWA)"
+start = "Jan 2024"
+end = "Present"
+description = "Build and maintain OLX Indonesia and OLX mobbi platforms."
+highlights = [
+  "Tracking, translation and SEO for the customer-facing PWA",
+  "Supporting applications: admin dashboard, pricing, dealer and more",
+]
+
+[[experience]]
+company = "PT. Infosys Solusi Terpadu"
+role = "Frontend Developer"
+start = "May 2022"
+end = "Jan 2024"
+description = "Frontend development for CIMB Niaga banking projects."
+highlights = [
+  "CIMB Niaga EDC",
+  "CIMB Niaga ATM Business",
+]
+
+[[experience]]
+company = "DUIToken"
+role = "Lead Frontend Developer"
+start = "Aug 2023"
+end = "Nov 2023"
+description = "Built the Chica cryptocurrency dashboard system."
+highlights = [
+  "Managed tokens and holders",
+  "Monitored several exchanges",
+]
+
+[[experience]]
+company = "Freelance"
+role = "Frontend Developer"
+start = "Feb 2022"
+end = "May 2022"
+description = "Small projects such as landing pages and company profiles for UMKM."
+
+[[experience]]
+company = "WilEnglish"
+role = "Content Management"
+start = "Sep 2021"
+end = "Feb 2022"
+description = "Managed social media accounts from research, content planning, design and uploading to content evaluation."
+
+[[experience]]
+company = "STIE Ekadharma Indonesia"
+role = "Finance Administrative Officer"
+start = "Nov 2018"
+end = "Sep 2021"
+description = "Finance administration."
+
+[[experience]]
+company = "IKMI RISKINA COLLAGE"
+role = "IT Support"
+start = "Nov 2016"
+end = "Nov 2018"
+description = "Maintained and repaired electronic systems, including CCTV, servers, computer laboratories and attendance systems."
+
+# ── Projects ──────────────────────────────────────────────────
+
+[[projects]]
+name = "OLX Indonesia"
+description = "Build and maintenance of OLX Indonesia and OLX mobbi — tracking, translation, SEO and supporting applications."
+technologies = ["React", "TypeScript", "PWA"]
+highlights = [
+  "Customer-facing PWA serving one of Indonesia's largest marketplaces",
+  "Admin dashboard, pricing and dealer supporting applications",
+  "Tracking, translation and SEO improvements",
+]
+url = "https://www.olx.co.id"
+
+[[projects]]
+name = "CIMB Niaga (ATM Business & EDC)"
+description = "Frontend development for CIMB Niaga banking systems covering ATM business and EDC platforms."
+technologies = ["Vue.js", "JavaScript"]
+highlights = [
+  "ATM business management platform",
+  "EDC (Electronic Data Capture) system",
+]
+
+[[projects]]
+name = "Chica Crypto Dashboard"
+description = "Cryptocurrency dashboard system for DUIToken to manage tokens, holders and monitor several exchanges."
+technologies = ["Vue.js", "WebSocket"]
+highlights = [
+  "Token and holder management",
+  "Real-time monitoring across several exchanges",
+]
